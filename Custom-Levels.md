@@ -28,25 +28,25 @@ You should then see something like this.
 
 Once you see that, click the "Other Node" Button, and search for a "Level" node. That will be our root node, for the level. It should look like the end castles you see in Super Mario Bros.!
 
-![alt text](image-2.png)
+![](https://raw.githubusercontent.com/JHDev2006/SMWR-Guides/main/CreatingLevels/image-2.png)
 
 Once that Level node has been added to your scene tree. We next want to add all of the required Nodes and Scenes needed to make the Level actually function! We can do this through a handy shortcut I added to make it easier and less repetitive!
 
 Lets go to the "Mario Helper" tab, which should be at the bottom center of your window. This is an addon I made, which has some handy shortcuts, allowing us to develop content faster! The tab should look something like this.
-![alt text](image-3.png)
+![](https://raw.githubusercontent.com/JHDev2006/SMWR-Guides/main/CreatingLevels/image-3.png)
 
 We want to click the "Add Starting Level Nodes" button, which will automatically add our Player, Background and Tilemap nodes, and you should start to see where the level will take shape!
 
 Your scene should now look something like this!
-![alt text](image-4.png)
+![](https://raw.githubusercontent.com/JHDev2006/SMWR-Guides/main/CreatingLevels/image-4.png)
 
 Now, before you do anything else! Make sure that the editor's snap grid has been set to 8x8, this is very important to make sure that everything aligns nicely!
 
-![alt text](image-17.png)
+![](https://raw.githubusercontent.com/JHDev2006/SMWR-Guides/main/CreatingLevels/image-17.png)
 
-![alt text](image-18.png)
+![](https://raw.githubusercontent.com/JHDev2006/SMWR-Guides/main/CreatingLevels/image-18.png)
 
-![alt text](image-19.png)
+![](https://raw.githubusercontent.com/JHDev2006/SMWR-Guides/main/CreatingLevels/image-19.png)
 
 Before we start making some levels, lets first go through what each of the nodes do.
 
@@ -81,17 +81,17 @@ Introducing terrains! This is used to automatically select a tile, based on its 
 This is very easy to access, and has lots of modes which makes painting tiles far easier. like Square, Paint Bucket, and Line.
 
 To access terrains, simply click the "Terrain" tab. This will present a choice of tiles to use at the left hand side. It should look something like this.
-![alt text](image-5.png)
+![](https://raw.githubusercontent.com/JHDev2006/SMWR-Guides/main/CreatingLevels/image-5.png)
 
 From here, you  can select the terrain you want to use, and can then simply paint the terrain to fit! Mind you, terrains ONLY WORK for basic tiles, SLOPES ARE NOT POSSIBLE TO BE AUTO TILED, they must be placed manually in the "TileMap" menu.
 
-![alt text](image-6.png)
+![](https://raw.githubusercontent.com/JHDev2006/SMWR-Guides/main/CreatingLevels/image-6.png)
 
 *As you can see, we are starting to see a level come together!*
 
 And if we simply press F6, to run the scene... (Be sure to save the scene first!)
 
-![alt text](image-7.png)
+![](https://raw.githubusercontent.com/JHDev2006/SMWR-Guides/main/CreatingLevels/image-7.png)
 
 We can start testing our level!
 
@@ -100,13 +100,13 @@ We can start testing our level!
 
 Now that we have got basic terrain for our level to use, lets start to populate our level with some objects and enemies! This is trivially easy to do in Godot. To start, lets go to the "Asset Drawer" tab at the bottom of the window. This is located where "TileMap" and "Mario Helper" are.
 
-![alt text](image-8.png)
+![](https://raw.githubusercontent.com/JHDev2006/SMWR-Guides/main/CreatingLevels/image-8.png)
 
 This is the Asset Drawer! Derived from the 'Instance Dock' addon by KoBeWi, it allows us to simply drag out the objects that we would like to add onto our scene, just like in Super Mario Maker! Explore the various tabs, and see what you can add already!
 
 Once you've added an object to the scene, have a look at the inspector for the node, the node may have some values which will allow you to further customize its behaviour! (Changing Koopa Colours, Adding wings to Galoombas, etc...)
 
-![alt text](image-9.png)
+![](https://raw.githubusercontent.com/JHDev2006/SMWR-Guides/main/CreatingLevels/image-9.png)
 
 *Our level is starting to look a bit more lively!*
 
@@ -116,32 +116,31 @@ If you cannot find a specific object in the Asset Drawer, try searching for it u
 
 If you want to add items into blocks, so that they dispense them upon being hit, simply drag and drop the scene, from either the FileSystem or Asset Drawer, into the "item" value, in the inspector. It should look like this.
 
-![alt text](image-10.png)
+![](https://raw.githubusercontent.com/JHDev2006/SMWR-Guides/main/CreatingLevels/image-10.png)
 *Without an item*
 
-![alt text](image-11.png)
+![](https://raw.githubusercontent.com/JHDev2006/SMWR-Guides/main/CreatingLevels/image-11.png)
 *With an Item*
 
 You can put anything you want in a block! Stars, Koopas, Clones of the player! Go wild and see what you can discover!
 
-![alt text](image-12.png)
+![](https://raw.githubusercontent.com/JHDev2006/SMWR-Guides/main/CreatingLevels/image-12.png)
 
 ### Pipes
 Pipes are a little bit different to setup then how your used to, to start, they do not have any included visuals, if you want a pipe to look like a pipe, youll want to place the relevant tiles in your tilemap.
 
-![alt text](image-14.png)
-
+![](https://raw.githubusercontent.com/JHDev2006/SMWR-Guides/main/CreatingLevels/image-14.png)
 *Theres plenty of pipe colours to choose from!*
 
 
 From there, go to the "Misc" tab in the asset drawer, and place down the Pipe Area scene. It looks like a green pipe in the drawer.
-![alt text](image-15.png)
+![](https://raw.githubusercontent.com/JHDev2006/SMWR-Guides/main/CreatingLevels/image-15.png)
 
 You want to place the PipeArea halfway over the pipe. Feel free to use this image for reference.
-![alt text](image-16.png)
+![](https://raw.githubusercontent.com/JHDev2006/SMWR-Guides/main/CreatingLevels/image-16.png)
 
 Using the inspector, you can then customize how it behaves, and what level the pipe goes to.
-![alt text](image-20.png)
+![](https://raw.githubusercontent.com/JHDev2006/SMWR-Guides/main/CreatingLevels/image-20.png)
 
 The important values are: Enter Direction, Level Scene and Pipe ID. These ones control the main functions of how a pipe behave. 
 
