@@ -9,7 +9,7 @@ Video Tutorial by GDQuest: https://www.youtube.com/watch?v=L2D1kT8zOrw&t
 Article by Godot: https://docs.godotengine.org/en/stable/getting_started/introduction/index.html#toc-learn-introduction
 
 
-This tutorial will also assume that you have already successfully imported the project file into Godot. You can learn how to import the project files into Godot here.
+This tutorial will also assume that you have already successfully imported the project file into Godot. You can learn how to import the project files into Godot here: https://www.youtube.com/watch?v=ISr1gOzp_5I
 
 Now that you are hopefully familiar with how Godot functions. Let's get into making your first level!
 
