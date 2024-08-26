@@ -18,8 +18,8 @@ Now that you are hopefully familiar with how Godot functions. Let's get into mak
 ## Setup
 Creating a level is easy! To start we first want to make a new scene. We can do this by clicking "Scene" and then "New Scene" at the top right corner of the editor.
 
-![alt text](image.png)
 
+![](https://raw.githubusercontent.com/JHDev2006/SMWR-Guides/main/CreatingLevels/image-1.png)
 
 You should then see something like this.
 
