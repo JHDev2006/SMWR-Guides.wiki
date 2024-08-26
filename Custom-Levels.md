@@ -23,7 +23,7 @@ Creating a level is easy! To start we first want to make a new scene. We can do 
 
 You should then see something like this.
 
-![](https://raw.githubusercontent.com/JHDev2006/SMWR-Guides/main/CreatingLevels/image_1.png)
+![](https://raw.githubusercontent.com/JHDev2006/SMWR-Guides/main/CreatingLevels/image-1.png)
 
 
 Once you see that, click the "Other Node" Button, and search for a "Level" node. That will be our root node, for the level. It should look like the end castles you see in Super Mario Bros.!
