@@ -175,6 +175,7 @@ Once your happy with everything, lets export the level! Go to the 'ModPacker' ta
 from there, you wanna keep track of the files you changed / added, for the context of this guide, it should just be the level scene(s) and the `LevelInfo` resource file
 
 To start, get the file paths of the scenes and resources you use, this can be easily done by switching to the filesystem tab and rightclicking the file you want to add, and selecting Copy Path. (NOT COPY ABSOLUTE PATH), the paste it into the "File Path to add..." field, then click "Add Path to list" thisll add it to the list at the top, repeat this for every file you want to include in the pck.
+
 ![alt text](https://raw.githubusercontent.com/JHDev2006/SMWR-Guides/main/CreatingLevels/image-23.png)
 
 Once your happy with the list, put the name of pck file you want, in the "PCK File Name." field, then click "Export Mod!", you can find your newly exported level in "user://ExportedAddons", the user:// folder can be found by clicking `Editor > Open User Data Folder`
